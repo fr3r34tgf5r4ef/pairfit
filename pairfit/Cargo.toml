@@ -1,0 +1,24 @@
+[package]
+name = "pairfit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Find the cheapest harness and model pair that can do your kind of coding task"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+clap = { version = "4", features = ["derive"] }
+ctrlc = { version = "3", features = ["termination"] }
+fastrand = "2"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+which = "7"
+
+[profile.release]
+strip = true
+lto = true
